@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+:root {
+  --bg: #f8f6f2;
+  --surface: #ffffff;
+  --ink: #16181a;
+  --muted: #525860;
+  --accent: #b84a27;
+  --accent-dark: #93381b;
+  --slate: #1e293b;
+  --border: #e5dfd6;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display), Georgia, serif;
+}
+
+/* Subtle architectural tile-grid background */
+.tile-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(22, 24, 26, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 24, 26, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.reveal-up {
+  will-change: transform, opacity;
+}
