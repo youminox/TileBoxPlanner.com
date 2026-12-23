@@ -20,9 +20,8 @@ export default function AffiliateDisclosurePage() {
       <p>
         <strong>As an Amazon Associate, we earn from qualifying purchases.</strong> When you click on an
         outbound Amazon product link on {SITE_DOMAIN} and complete a qualifying purchase, we may receive a small
-        commission at no additional cost to you. All outbound affiliate links are marked with{" "}
-        <code>rel=&quot;nofollow sponsored&quot;</code> in compliance with Google Search guidelines and FTC
-        endorsement disclosure rules.
+        commission at no additional cost to you. All outbound affiliate links are clearly disclosed
+        in compliance with FTC endorsement disclosure rules.
       </p>
       <p>
         Product prices, box coverages, and stock availability on Amazon change frequently. Always verify final
