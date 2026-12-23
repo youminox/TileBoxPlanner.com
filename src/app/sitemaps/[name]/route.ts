@@ -43,6 +43,7 @@ export async function GET(
       { path: "/", freq: "weekly", prio: "1.0" },
       { path: "/guides/", freq: "daily", prio: "0.9" },
       { path: "/about/", freq: "monthly", prio: "0.6" },
+      { path: "/carlos-eden-lingan-borja/", freq: "monthly", prio: "0.7" },
       { path: "/affiliate-disclosure/", freq: "yearly", prio: "0.3" },
       { path: "/privacy-policy/", freq: "yearly", prio: "0.3" },
       { path: "/terms-of-service/", freq: "yearly", prio: "0.3" },

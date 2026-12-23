@@ -17,7 +17,7 @@ export default function Footer() {
               reviews of tile cutters, spacers, leveling systems, and installation tools.
             </p>
             <p className="mt-4 text-xs text-[#8b949e]">
-              Operated by {LEGAL_OWNER.name} · {LEGAL_OWNER.location}
+              Domicile: {LEGAL_OWNER.location}
               <br />
               Contact:{" "}
               <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">
@@ -96,7 +96,14 @@ export default function Footer() {
             Amazon.es. As an Amazon Associate, we earn from qualifying purchases at no additional cost to you.
           </p>
           <p className="mt-3">
-            © {year} {SITE_DOMAIN} — Owned by {LEGAL_OWNER.name} ({LEGAL_OWNER.location}). All rights reserved.
+            © {year} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#e5dfd6] underline decoration-[#e07a5f]/70 underline-offset-4 transition-colors hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . All rights reserved.
           </p>
         </div>
       </div>
